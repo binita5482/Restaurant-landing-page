@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Restaurant</title>
+</head>
+<body>
+  
+  <header class="hero">
+    <h1>Restaurant</h1>
+    <p>Fresh & tasty food.</p>
+    <div>
+      <a href="#menu" class="btn">get Menu</a>
+      <a href="#booking" class="btn">Book Table</a>
+    </div>
+    
+  </header>
+
+  <section id="menu" class="sections">
+    <h2>Menu</h2>
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="starter">Starters</button>
+      <button class="filter" data-filter="main">Mains</button>
+      <button class="filter" data-filter="dessert">Desserts</button>      
+    </div>
+
+    <div class="dishes">
+      <div class="dish" data-category="starter">
+        <h3>Spring Rolls</h3>
+        <p>Crispy and golden.</p>
+        <span>Rs. 200</span>
+       </div>
+
+      <div class="dish" data-category="starter">
+        <h3>Tomato soup</h3>
+        <p>warm & creamy.</p>
+        <span>Rs. 150</span>
+      </div>
+
+      <div class="dish" data-category="starter">
+        <h3>Soupe du jour</h3>
+        <p>Soup of the day</p>
+        <span>Rs. 530</span>
+      </div>
+
+      <div class="dish" data-category="starter">
+        <h3>Salade à la mangue et au magret fumé</h3>
+        <p>A salad of mango and smoked duck magret</p>
+        <span>Rs. 1650</span>
+      </div>
+      
+      <div class="dish" data-category="main">
+        <h3> Grilld chicken</h3>
+        <p>with herbs and rice.</p>
+        <span>Rs. 500</span>
+      </div>
+
+      <div class="dish" data-category="main">
+        <h3>Veggie Pasta</h3>
+        <p>Fresh seasonal veggies.</p>
+        <span>Rs. 300</span>
+      </div>
+
+      <div class="dish" data-category="main">
+        <h3>Quiche aux légumes du jour</h3>
+        <p>Seasonal vegetable and cheese quiche</p>
+        <span>Rs.1090</span>
+      </div>
+
+      <div class="dish" data-category="main">
+        <h3>Salade toulousaine</h3>
+        <p>Mixed green salad with duck gesiers and croutons.</p>
+        <span>Rs.905</span>
+      </div>
+
+      <div class="dish" data-category="dessert">
+        <h3>Gâteau au Chocolat</h3>
+        <p>Chocolate cake.</p>
+        <span>Rs. 530</span>
+      </div>
+
+      <div class="dish" data-category="dessert">
+        <h3>Gâteau Grand-mère</h3>
+        <p>Spice and almond cake</p>
+        <span>Rs. 530</span>
+      </div>
+
+      <div class="dish" data-category="dessert">
+        <h3>Coulant au chocolat</h3>
+        <p>Warm chocolate cake served with crème anglaise</p>
+        <span>Rs. 810</span>
+      </div>
+
+      <div class="dish" data-category="dessert">
+        <h3>Tarte au citron</h3>
+        <p>Lemon tart</p>
+        <span> Rs. 530 — Rs. 595</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sections" id="booking">
+    <h2>Book  Table</h2>
+    <form action="" id="bookingform">
+      <input type="text" id="Name" placeholder="Your name" required>
+      <input type="date" id="date" required>
+      <select name="" id="Guests">
+        <option value="1">one</option>
+        <option value="2">two</option>
+        <option value="3">three</option>
+        <option value="4">four</option>       
+      </select>
+      <button class="btn" type="submit" id="form-submit">Reserve table</button>
+    </form>
+    <h3 id="bookingMsg"></h3>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
